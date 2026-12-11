@@ -2,22 +2,39 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>彭菊兰医疗健康记录（2026-12-10）</title>
 <style>
-body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;margin:0 auto;max-width:960px;padding:16px;color:#222;line-height:1.6}
-h1{font-size:22px}h2{font-size:19px;border-bottom:2px solid #b00;padding-bottom:4px;margin-top:36px}h3{font-size:16px}h4{font-size:15px;margin:8px 0}
-table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0}td,th{border:1px solid #ccc;padding:5px 7px;text-align:left;vertical-align:top}th{background:#f2f2f2}
-.card{border:1px solid #ddd;border-radius:8px;padding:12px;margin:10px 0}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;margin:0 auto;max-width:1000px;padding:16px;color:#222;line-height:1.65;background:#f6f6f3}
+h1{font-size:24px;margin:8px 0}h2{font-size:20px;border-bottom:2px solid #b00;padding-bottom:4px;margin-top:36px}h3{font-size:16px}h4{font-size:15px;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0;background:#fff}td,th{border:1px solid #ddd;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f2f2f2}
+.card{border:1px solid #e3e3e0;border-radius:10px;padding:14px;margin:10px 0;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.06)}
 .src{color:#888;font-size:12px}.note{color:#555;font-size:13px}.dt{white-space:nowrap}
 .up{color:#c00;font-weight:700}.down{color:#06c;font-weight:700}
-.warn{background:#fff3cd;border:1px solid #e6c200;border-radius:6px;padding:10px}
-nav{position:sticky;top:0;background:#fff;padding:8px 0;border-bottom:1px solid #ddd;font-size:14px}
+.warn{background:#fff3cd;border:1px solid #e6c200;border-radius:8px;padding:10px}
+.good{background:#e6f4ea;border:1px solid #34a853;border-radius:8px;padding:10px}
+.bad{background:#fce8e6;border:1px solid #c5221f;border-radius:8px;padding:10px}
+nav{position:sticky;top:0;background:#fff;padding:8px 0;border-bottom:1px solid #ddd;font-size:14px;z-index:10}
 nav a{margin-right:12px;color:#b00}
+.dash{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:12px 0}
+.dash .stat{background:#fff;border:1px solid #e3e3e0;border-radius:10px;padding:12px}
+.dash .stat b{font-size:17px}
+.badge{display:inline-block;padding:1px 8px;border-radius:20px;font-size:12px;font-weight:700}
+.b-red{background:#fce8e6;color:#a50e0e}.b-amber{background:#fef7e0;color:#7a5c00}.b-green{background:#e6f4ea;color:#137333}.b-grey{background:#f1f3f4;color:#5f6368}
 @media print{nav{display:none}}
 </style></head><body>
-<nav><a href="#overview">总览</a><a href="#advice">治疗建议</a><a href="#timeline">时间线</a><a href="#diag">诊断与病理</a><a href="#imaging">检查影像</a><a href="#labs">化验</a><a href="#meds">用药</a><a href="#visits">就诊</a><a href="#corr">往来邮件</a><a href="#cause">原因分析</a><a href="#treat">治疗方向</a><a href="#experts">权威专家会诊</a><a href="#pending">待确认</a></nav>
+<nav><a href="#overview">一图看懂</a><a href="#key">关键指标</a><a href="#analysis">病情分析</a><a href="#advice">治疗建议</a><a href="#experts">权威专家会诊</a><a href="#timeline">时间线</a><a href="#diag">诊断与病理</a><a href="#imaging">检查影像</a><a href="#labs">化验</a><a href="#meds">用药</a><a href="#visits">就诊</a><a href="#corr">往来邮件</a><a href="#cause">原因分析</a><a href="#treat">治疗方向</a><a href="#pending">待确认</a></nav>
 <h1>彭菊兰医疗健康记录</h1>
 <p class="warn">本页托管于 GitHub Pages（免费公开版）。只供家人记录与就医讨论用，不是诊断；最终方案以主治医生为准。数据来自 mother-medical-records-2026-12-10.json；每条事实均注来源页码，不确定的标“未确认”。免费版是公开链接，拿到链接的人都能看；如需限制访问请告诉我。</p>
 
-<h2 id="overview">总览</h2>
+<h2 id="overview">一图看懂</h2>
+<div class='dash'>
+    <div class='stat'><div class='note'>诊断</div><b>胰尾恶性肿瘤并多发转移</b><br><span class='note'>肝脏转移瘤；按 CT + 病理推断 IV 期（报告原文未明写分期）</span></div>
+    <div class='stat'><div class='note'>基因</div><b>KRAS G12C 阳性</b><br><span class='note'>qPCR 单基因检测；广谱 NGS 还没送，建议做</span></div>
+    <div class='stat'><div class='note'>治疗状态</div><b>尚未开始全身抗癌治疗</b><br><span class='note'>医生方案：AG + 索凡替尼 + 替雷利珠单抗（是否已开始未确认）</span></div>
+    <div class='stat'><div class='note'>试验窗口</div><b>约 2027-01-06 截止</b><br><span class='note'>RASolute 303 要求确诊转移后 6 周内同意入组；化疗一旦开始即失去资格</span></div>
+    </div>
+    <h4>最新关键数字（自动取最近一次化验）</h4>
+    <div class='dash'>
+    <div class='stat'><div class='note'>CA19-9（2026-11-20）</div><b>7852.35 U/mL</b> <span class='badge b-red'>↑</span></div><div class='stat'><div class='note'>CEA（2026-11-20）</div><b>33.38 ng/mL</b> <span class='badge b-red'>↑</span></div><div class='stat'><div class='note'>血红蛋白（2026-12-08）</div><b>98 g/L</b> <span class='badge b-red'>↓</span></div><div class='stat'><div class='note'>血小板（2026-12-08）</div><b>124 ×10^9/L</b> <span class='badge b-red'>↓</span></div><div class='stat'><div class='note'>ALT（2026-12-08）</div><b>161 U/L</b> <span class='badge b-red'>↑</span></div><div class='stat'><div class='note'>AST（2026-12-08）</div><b>134 U/L</b> <span class='badge b-red'>↑</span></div>
+    </div>
 <div class="card">
 <p><b>姓名：</b>彭菊兰　<b>性别：</b>女　<b>出生日期：</b>1952-05-05（各份病历一致；家里生日表记农历五月初五，公历/农历口径待核实）</p>
 <p><b>住址：</b>长沙市天心区南湖路狮子山 15 栋 607 房　<b>电话：</b>186****6662（原文见 PDF，预览打码）</p>
@@ -26,6 +43,24 @@ nav a{margin-right:12px;color:#b00}
 <p><b>关键趋势（只列数值）：</b>血红蛋白 122→120→98 g/L；血小板 109→116→124（仍低于下限）；ALT 17→20.2→161；AST 21→23.2→134；白蛋白 40.6→37.93→35.7；总胆汁酸 1.00→1.47→20.59；CEA 19.9→33.38。</p>
 <p><b>三份来源：</b>3.pdf（2025 年车祸住院 9 页）；upload.pdf（2026 年癌症检查 23 页）；2026-12-11_08.18.pdf（2025 年 4 月头晕住院 18 页）。2025 年外伤与 2026 年癌症分开记。</p>
 </div>
+
+<h2 id="key">癌症关键指标（单独列出）</h2>
+<p class='warn'>本栏目是按化验数据自动算的监测表，不是诊断；最终判断以主治医生为准。参考值是常规范围，不同医院略有差异，以报告单为准；报告单上的 ↑ ↓ 本身就是按该医院参考值标的。</p>
+    <table><tr><th>指标</th><th>为什么关键</th><th>最新值（日期）</th><th>参考值</th><th>状态</th><th>趋势</th><th>怎么关注</th></tr><tr><td><b>CA19-9</b></td><td>胰腺癌最重要的肿瘤标志物，跟踪疗效与复发的第一指标。</td><td>7852.35 U/mL（2026-11-20）<br><span class='note'>变化：7852.35 U/mL（2026-11-20） U/mL</span></td><td>0-37 U/mL</td><td><span class='badge b-red'>高于参考</span></td><td><span class='badge b-grey'>仅一次数据</span></td><td>每次化疗前后或每 2-4 周复查；有效治疗后应明显下降；单次变化不等于进展，要结合 CT 看。</td></tr><tr><td><b>CEA 癌胚抗原</b></td><td>辅助肿瘤标志物，与 CA19-9 一起看趋势。</td><td>33.38 ng/mL（2026-11-20）<br><span class='note'>变化：19.9→33.38 ng/mL</span></td><td>0-5.0 ng/mL</td><td><span class='badge b-red'>高于参考</span></td><td><span class='badge b-red'>↑ 上升</span></td><td>与 CA19-9 同步复查；两者同向变化更有意义。</td></tr><tr><td><b>CA125</b></td><td>与腹膜转移、腹水相关，升高提示腹膜受累可能。</td><td>426.34 U/mL（2026-11-20）<br><span class='note'>变化：426.34 U/mL（2026-11-20） U/mL</span></td><td>0-35 U/mL</td><td><span class='badge b-red'>高于参考</span></td><td><span class='badge b-grey'>仅一次数据</span></td><td>复查时与 CA19-9 一起看；结合有无腹水、腹胀。</td></tr><tr><td><b>CA153</b></td><td>辅助肿瘤标志物。</td><td>180.45 U/mL（2026-11-20）<br><span class='note'>变化：180.45 U/mL（2026-11-20） U/mL</span></td><td>0-25 U/mL</td><td><span class='badge b-red'>高于参考</span></td><td><span class='badge b-grey'>仅一次数据</span></td><td>与 CA19-9 一起复查。</td></tr><tr><td><b>CA724</b></td><td>辅助肿瘤标志物（胃肠道肿瘤）。</td><td>21.71 U/mL（2026-11-20）<br><span class='note'>变化：21.71 U/mL（2026-11-20） U/mL</span></td><td>0-6.9 U/mL</td><td><span class='badge b-red'>高于参考</span></td><td><span class='badge b-grey'>仅一次数据</span></td><td>与 CA19-9 一起复查。</td></tr><tr><td><b>CYFRA21-1</b></td><td>细胞角蛋白片段，辅助判断肿瘤负荷。</td><td>11.81 ng/mL（2026-11-20）<br><span class='note'>变化：11.81 ng/mL（2026-11-20） ng/mL</span></td><td>0-3.3 ng/mL</td><td><span class='badge b-red'>高于参考</span></td><td><span class='badge b-grey'>仅一次数据</span></td><td>与 CA19-9 一起复查。</td></tr><tr><td><b>血红蛋白</b></td><td>贫血程度；决定化疗能不能按时打、要不要输血。</td><td>98 g/L（2026-12-08）<br><span class='note'>变化：122→120→98 g/L</span></td><td>115-150 g/L</td><td><span class='badge b-red'>低于参考</span></td><td><span class='badge b-red'>↓ 下降</span></td><td>每次化疗前必查；明显下降、头晕乏力加重时告诉医生。</td></tr><tr><td><b>血小板</b></td><td>太低会出血、化疗要推迟；她还在吃利伐沙班抗凝，更要盯。</td><td>124 ×10^9/L（2026-12-08）<br><span class='note'>变化：109→116→124 x10^9/L</span></td><td>125-350 x10^9/L</td><td><span class='badge b-red'>低于参考</span></td><td><span class='badge b-green'>↑ 上升</span></td><td>每次化疗前必查；有出血（牙龈、鼻血、黑便、皮下淤青）马上告诉医生。</td></tr><tr><td><b>白细胞</b></td><td>化疗后骨髓抑制的信号；太低容易感染发烧。</td><td>5.04 ×10^9/L（2026-12-08）<br><span class='note'>变化：3.97→4.07→5.04 x10^9/L</span></td><td>3.5-9.5 x10^9/L</td><td><span class='badge b-green'>参考范围内</span></td><td><span class='badge b-green'>↑ 上升</span></td><td>每次化疗前必查；发烧 ≥38°C 马上就医，不要等。</td></tr><tr><td><b>中性粒细胞</b></td><td>抗感染的主力；化疗后最低点常在用药后 7-14 天。</td><td>3.16 ×10^9/L（2026-12-08）<br><span class='note'>变化：2.54→2.81→3.16 x10^9/L</span></td><td>1.8-6.3 x10^9/L</td><td><span class='badge b-green'>参考范围内</span></td><td><span class='badge b-green'>↑ 上升</span></td><td>与白细胞同步查；发烧时立即查血常规。</td></tr><tr><td><b>ALT（谷丙转氨酶）</b></td><td>肝细胞损伤；肝转移、药物都可让它升高。</td><td>161 U/L（2026-12-08）<br><span class='note'>变化：17→20.2→161 U/L</span></td><td>7-40 U/L</td><td><span class='badge b-red'>高于参考</span></td><td><span class='badge b-red'>↑ 上升</span></td><td>每次化疗前必查；明显升高时医生会评估是否减量或护肝。</td></tr><tr><td><b>AST（谷草转氨酶）</b></td><td>与 ALT 一起看肝脏受累程度。</td><td>134 U/L（2026-12-08）<br><span class='note'>变化：21→23.2→134 U/L</span></td><td>13-35 U/L</td><td><span class='badge b-red'>高于参考</span></td><td><span class='badge b-red'>↑ 上升</span></td><td>与 ALT 同步查。</td></tr><tr><td><b>总胆红素</b></td><td>胆道有没有堵；升高可能影响化疗药用量。</td><td>8.06 umol/L（2026-12-08）<br><span class='note'>变化：11.9→14.06→8.06 umol/L</span></td><td>3.4-17.1 umol/L</td><td><span class='badge b-green'>参考范围内</span></td><td><span class='badge b-green'>↓ 下降</span></td><td>每次化验都看；皮肤眼睛发黄、尿色加深要告诉医生。</td></tr><tr><td><b>总胆汁酸</b></td><td>肝脏清除能力；升高常与肝转移、胆汁淤积有关。</td><td>20.59 umol/L（2026-12-08）<br><span class='note'>变化：1→1.47→20.59 umol/L</span></td><td>&lt;=9.67 umol/L</td><td><span class='badge b-red'>高于参考</span></td><td><span class='badge b-red'>↑ 上升</span></td><td>与肝功能同步查；结合胆红素一起看。</td></tr><tr><td><b>白蛋白</b></td><td>营养与肝脏合成功能；低了提示营养差、化疗耐受差。</td><td>35.7 g/L（2026-12-08）<br><span class='note'>变化：40.6→37.93→35.7 g/L</span></td><td>40-55 g/L</td><td><span class='badge b-red'>低于参考</span></td><td><span class='badge b-red'>↓ 下降</span></td><td>每次化验都看；注意体重、食欲；营养支持要早做。</td></tr><tr><td><b>肌酐</b></td><td>肾功能；很多化疗药靠肾排，肾不好要调剂量。</td><td>68 umol/L（2026-12-08）<br><span class='note'>变化：56→46→68 umol/L</span></td><td>41-73 umol/L</td><td><span class='badge b-green'>参考范围内</span></td><td><span class='badge b-red'>↑ 上升</span></td><td>每次化疗前必查；结合 eGFR 一起看。</td></tr><tr><td><b>D-二聚体</b></td><td>血栓活动信号；她已有小腿静脉血栓，又在抗凝。</td><td>7.82 mg/L（2026-11-20）<br><span class='note'>变化：7.82 mg/L（2026-11-20） mg/L</span></td><td>0-0.55 mg/L</td><td><span class='badge b-red'>高于参考</span></td><td><span class='badge b-grey'>仅一次数据</span></td><td>定期复查；腿肿腿痛、胸闷气短马上就医。</td></tr><tr><td><b>血糖</b></td><td>胰腺功能；胰尾肿瘤、化疗都可影响血糖。</td><td>无数据</td><td>3.9-6.1</td><td><span class='badge b-grey'>未评</span></td><td><span class='badge b-grey'>无数据</span></td><td>化疗期间常查；口渴多尿、乏力明显要测血糖。</td></tr><tr><td><b>糖化血红蛋白</b></td><td>近 2-3 个月平均血糖，反映胰腺功能。</td><td>5.4 %（2026-11-20）<br><span class='note'>变化：5.4 %（2026-11-20） %</span></td><td>4.0-6.0 %</td><td><span class='badge b-green'>参考范围内</span></td><td><span class='badge b-grey'>仅一次数据</span></td><td>每 3 个月查一次。</td></tr><tr><td><b>TSH（促甲状腺激素）</b></td><td>免疫治疗（替雷利珠单抗）前基线；免疫性甲状腺炎要早发现。</td><td>2.32 mIU/L（2026-11-20）<br><span class='note'>变化：1.565→2.32 mIU/L</span></td><td>0.35-4.94 mIU/L</td><td><span class='badge b-green'>参考范围内</span></td><td><span class='badge b-red'>↑ 上升</span></td><td>免疫治疗前查基线，治疗中定期复查；心慌手抖、怕冷乏力告诉医生。</td></tr></table>
+    <h4>医生视角的复查计划（常规做法，具体以主治医生安排为准）</h4>
+    <table><tr><th>什么时候</th><th>查什么</th><th>为什么</th></tr>
+    <tr><td>每次化疗前</td><td>血常规、肝肾功能、电解质、凝血</td><td>决定能不能按时化疗、剂量要不要调</td></tr>
+    <tr><td>每 2 个化疗周期（约 6-8 周）</td><td>肿瘤标志物（CA19-9、CEA 等）+ CT</td><td>疗效评估：肿瘤缩小 / 稳定 / 进展</td></tr>
+    <tr><td>免疫治疗期间</td><td>甲状腺功能、血糖、肝功能</td><td>免疫相关副作用早发现</td></tr>
+    <tr><td>平时在家</td><td>体重、食欲、疼痛、体温、有无腿肿</td><td>发烧、出血、黄疸、腿肿胸闷，马上就医</td></tr></table>
+
+<h2 id="analysis">病情分析（数据自动算）</h2>
+<p class='warn'>以下文字是程序按化验数据自动算出来的描述，不是诊断；变化的原因与处理以主治医生判断为准。</p>
+    <div class='card'><h4>肿瘤标志物</h4><p>CA19-9 7852.35 U/mL（2026-11-20）；CEA 33.38 ng/mL（2026-11-20）；CA125 426.34 U/mL（2026-11-20）；CA153 180.45 U/mL（2026-11-20）；CA724 21.71 U/mL（2026-11-20）；CYFRA21-1 11.81 ng/mL（2026-11-20）。6 / 6 项高于参考值。CA19-9 只有一次数据（2026-11-20），无趋势可比，下次复查对比最关键。</p></div>
+    <div class='card'><h4>血象（贫血、感染与出血风险）</h4><p>血红蛋白 122→120→98 g/L（连续下降），最新 98 g/L，低于参考下限 115；血小板 109→116→124，仍低于参考下限 125，但方向向上；白细胞最新 5.04 ×10^9/L（2026-12-08）；中性粒细胞最新 3.16 ×10^9/L（2026-12-08）。</p></div>
+    <div class='card'><h4>肝功能（肝转移负担与化疗耐受）</h4><p>ALT 17→20.2→161 U/L；AST 21→23.2→134 U/L；总胆汁酸 1→1.47→20.59 μmol/L（参考 ≤9.67）；总胆红素最新 8.06 umol/L（2026-12-08），在参考范围内；白蛋白 40.6→37.93→35.7 g/L（参考 40-55）。转氨酶与总胆汁酸明显升高，总胆红素目前正常；升高的原因记录里没写，需医生判断。</p></div>
+    <div class='card'><h4>肾功能与凝血</h4><p>肌酐最新 68 umol/L（2026-12-08）；D-二聚体最新 7.82 mg/L（2026-11-20）。</p></div>
+    <div class='card'><h4>总体一句话</h4><p>近几次化验里，向差的方向走的有 6 项（血红蛋白、ALT、AST、总胆汁酸、白蛋白、CEA），向好的方向走的有 1 项（血小板）。自 11 月中以来，贫血在加重、肝酶在升高，肿瘤标志物处于高位；尚未开始抗癌治疗，化疗耐受性要医生结合最新化验评估。每次新化验发来，本栏目自动重算。</p></div>
 
 <h2 id="advice">治疗建议（重点）</h2>
 <p class='warn'>本节是信息整理，供与主治医生讨论用，不是处方、不下定论；最终方案以主治医生为准。预后数字是群体中位数，不是个人预测。</p>
